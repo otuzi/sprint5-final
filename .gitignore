@@ -1,2 +1,11 @@
+# Go build
+bin/
+*.exe
+*.out
+
+# JetBrains / GoLand
 .idea/
 *.iml
+
+# macOS
+.DS_Store
